@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="760" height="390" preserveAspectRatio="xMinYMin meet" viewBox="0 0 760 390" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="760" height="390"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-390)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="30" y="368" style="font-family: BodySansBold; font-size: 13px;fill: rgb(14%,43%,46%); stroke:none;" transform="translate(0,736) scale(1,-1)">APPROVAL AND ACCEPTANCE ARE DIFFERENT</text>
+			<rect x="30" y="244" width="210" height="79" rx="8" ry="8" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="47" y="296" style="font-family: BodySansBold; font-size: 18px;fill: rgb(10%,20%,22%); stroke:none;" transform="translate(0,592) scale(1,-1)">Queued</text>
+			<text x="47" y="273" style="font-family: BodySans; font-size: 14.5px;fill: rgb(32%,40%,49%); stroke:none;" transform="translate(0,546) scale(1,-1)">Validated agreement</text>
+			<rect x="275" y="244" width="210" height="79" rx="8" ry="8" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="292" y="296" style="font-family: BodySansBold; font-size: 18px;fill: rgb(10%,20%,22%); stroke:none;" transform="translate(0,592) scale(1,-1)">Running</text>
+			<text x="292" y="273" style="font-family: BodySans; font-size: 14.5px;fill: rgb(32%,40%,49%); stroke:none;" transform="translate(0,546) scale(1,-1)">Bounded execution</text>
+			<rect x="520" y="244" width="210" height="79" rx="8" ry="8" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,94%,83%); fill-rule: evenodd;"/>
+			<text x="537" y="296" style="font-family: BodySansBold; font-size: 18px;fill: rgb(10%,20%,22%); stroke:none;" transform="translate(0,592) scale(1,-1)">Awaiting approval</text>
+			<text x="537" y="273" style="font-family: BodySans; font-size: 14.5px;fill: rgb(32%,40%,49%); stroke:none;" transform="translate(0,546) scale(1,-1)">Only when required</text>
+			<path d="M 240,283 L 275,283 Z" style="stroke: rgb(14%,43%,46%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="275 283, 268.6969 286.0448, 268.6969 279.9552" style="stroke: rgb(14%,43%,46%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,43%,46%); fill-rule: evenodd;"/>
+			<path d="M 485,283 L 520,283 Z" style="stroke: rgb(14%,43%,46%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="520 283, 513.6969 286.0448, 513.6969 279.9552" style="stroke: rgb(14%,43%,46%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,43%,46%); fill-rule: evenodd;"/>
+			<rect x="520" y="100" width="210" height="79" rx="8" ry="8" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="537" y="152" style="font-family: BodySansBold; font-size: 18px;fill: rgb(10%,20%,22%); stroke:none;" transform="translate(0,304) scale(1,-1)">Verifying</text>
+			<text x="537" y="129" style="font-family: BodySans; font-size: 14.5px;fill: rgb(32%,40%,49%); stroke:none;" transform="translate(0,258) scale(1,-1)">Readback + evidence</text>
+			<rect x="275" y="100" width="210" height="79" rx="8" ry="8" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="292" y="152" style="font-family: BodySansBold; font-size: 18px;fill: rgb(10%,20%,22%); stroke:none;" transform="translate(0,304) scale(1,-1)">Ready for review</text>
+			<text x="292" y="129" style="font-family: BodySans; font-size: 14.5px;fill: rgb(32%,40%,49%); stroke:none;" transform="translate(0,258) scale(1,-1)">Reviewable work packet</text>
+			<rect x="30" y="100" width="210" height="79" rx="8" ry="8" style="stroke: rgb(79%,84%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(89%,95%,94%); fill-rule: evenodd;"/>
+			<text x="47" y="152" style="font-family: BodySansBold; font-size: 18px;fill: rgb(10%,20%,22%); stroke:none;" transform="translate(0,304) scale(1,-1)">Accepted</text>
+			<text x="47" y="129" style="font-family: BodySans; font-size: 14.5px;fill: rgb(32%,40%,49%); stroke:none;" transform="translate(0,258) scale(1,-1)">Meets the agreement</text>
+			<path d="M 625,244 L 625,179 Z" style="stroke: rgb(14%,43%,46%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="625 179, 628.0448 185.3031, 621.9552 185.3031" style="stroke: rgb(14%,43%,46%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,43%,46%); fill-rule: evenodd;"/>
+			<path d="M 520,139 L 485,139 Z" style="stroke: rgb(14%,43%,46%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="485 139, 491.3031 135.9552, 491.3031 142.0448" style="stroke: rgb(14%,43%,46%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,43%,46%); fill-rule: evenodd;"/>
+			<path d="M 275,139 L 240,139 Z" style="stroke: rgb(14%,43%,46%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="240 139, 246.3031 135.9552, 246.3031 142.0448" style="stroke: rgb(14%,43%,46%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,43%,46%); fill-rule: evenodd;"/>
+			<path d="M 380,244 L 380,214 Z" style="stroke: rgb(2%,49%,51%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="380 214, 383.0448 220.3031, 376.9552 220.3031" style="stroke: rgb(2%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(2%,49%,51%); fill-rule: evenodd;"/>
+			<path d="M 380,214 L 560,214 Z" style="stroke: rgb(2%,49%,51%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="560 214, 553.6969 217.0448, 553.6969 210.9552" style="stroke: rgb(2%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(2%,49%,51%); fill-rule: evenodd;"/>
+			<path d="M 560,214 L 560,179 Z" style="stroke: rgb(2%,49%,51%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="560 179, 563.0448 185.3031, 556.9552 185.3031" style="stroke: rgb(2%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(2%,49%,51%); fill-rule: evenodd;"/>
+			<text x="310" y="193" style="font-family: BodySans; font-size: 12px;fill: rgb(2%,49%,51%); stroke:none;" transform="translate(0,386) scale(1,-1)">No approval required</text>
+			<path d="M 380,100 L 380,76 Z" style="stroke: rgb(14%,43%,46%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 380,76 L 750,76 Z" style="stroke: rgb(14%,43%,46%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 750,76 L 750,341 Z" style="stroke: rgb(14%,43%,46%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 750,341 L 380,341 Z" style="stroke: rgb(14%,43%,46%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 380,341 L 380,323 Z" style="stroke: rgb(14%,43%,46%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="380 323, 383.0448 329.3031, 376.9552 329.3031" style="stroke: rgb(14%,43%,46%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,43%,46%); fill-rule: evenodd;"/>
+			<text x="480" y="59" style="font-family: BodySans; font-size: 13px;fill: rgb(14%,43%,46%); stroke:none;" transform="translate(0,118) scale(1,-1)">Rework: new attempt, retained history</text>
+			<text x="30" y="25" style="font-family: BodySans; font-size: 15px;fill: rgb(32%,40%,49%); stroke:none;" transform="translate(0,50) scale(1,-1)">At any stage: block, cancel, or reconcile an unknown external outcome.</text>
+		</g>
+	</g>
+</svg>

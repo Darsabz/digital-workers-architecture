@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Please cite the authors and version of this whitepaper."
+title: "Digital Workers: An Architecture for Persistent, Human-Centered Work"
+authors:
+  - family-names: Sabzevari
+    given-names: Dariush
+  - family-names: Masterson
+    given-names: Carson
+version: "2.0"
+date-released: "2026-12-19"
+url: "https://github.com/Darsabz/digital-workers-architecture"
+preferred-citation:
+  type: report
+  title: "Digital Workers: An Architecture for Persistent, Human-Centered Work"
+  authors:
+    - family-names: Sabzevari
+      given-names: Dariush
+    - family-names: Masterson
+      given-names: Carson
+  year: 2026
+  version: "2.0"
+  url: "https://github.com/Darsabz/digital-workers-architecture"
+abstract: >-
+  A product concept and proposed architecture for persistent software roles,
+  shared context, coordinated execution, bounded authority, evidence-backed
+  outcomes, and human-centered oversight. The paper distinguishes a simulated
+  interaction prototype from the requirements of a production platform.
+keywords:
+  - digital workers
+  - persistent memory
+  - human-centered AI
+  - enterprise architecture
+  - durable execution
